@@ -18,3 +18,7 @@ data/*.csv
 
 # Temporary files
 *.log
+
+# Generated models and backup files
+models/*.joblib
+*.save

@@ -1,0 +1,4 @@
+Model,True Negatives,False Positives,False Negatives,True Positives
+Logistic Regression,17503,26,2197,47
+Optimized Decision Tree,17514,15,2224,20
+Optimized Random Forest,17529,0,2244,0
